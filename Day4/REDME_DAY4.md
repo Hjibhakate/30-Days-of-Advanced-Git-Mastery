@@ -1,6 +1,6 @@
 
 # Day 04: Recover Lost Commit History – Git Reflog
-![Day 4 ](./Day4.png)
+![Day 4 ](./DAY4.png)
 
 ## 1. What is Git Reflog?
 
